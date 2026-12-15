@@ -1,0 +1,12 @@
+Inventory collected on the 910B3 host on 2026-12-15.
+
+$ cat /sys/class/dmi/id/sys_vendor
+Huawei
+$ cat /sys/class/dmi/id/product_name
+Atlas 800T A2
+$ npu-smi info -t board -i 0 | grep -E 'Product Name|Software Version|Board ID'
+	Product Name                   : IT21HMDC_Bin6
+	Software Version               : 25.5.1
+	Board ID                       : 0x62
+
+The serving container was restricted to one device (ASCEND_VISIBLE_DEVICES=7).

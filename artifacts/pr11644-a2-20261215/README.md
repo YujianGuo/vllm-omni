@@ -30,3 +30,5 @@ A second run used the same candidate and environment with logging-only instrumen
 [Stage trace](trace/stage-trace.log) records terminal outputs for stages 0, 1 and 2 for both requests. The request ID prefix in each trace line matches the corresponding response ID. Both responses have `finish_reason: stop` and contain text and audio. See [response 1](trace/response0.json), [response 2](trace/response1.json) and [request log](trace/request.log). The decoded audio SHA256 values match output0.wav and output1.wav above respectively.
 
 The serving run uses turn mode with Stage 1 K-step disabled. It does not demonstrate the K-step model path or non-static stock capture within model serving. Those boundaries remain as described above.
+
+[Host inventory](host-inventory.txt) identifies the server as Huawei Atlas 800T A2.
