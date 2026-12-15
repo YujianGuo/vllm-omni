@@ -22,3 +22,11 @@ python request.py
 ```
 
 The request script sends the exact text prompt and saves each full response. Both responses returned HTTP 200 and contained a decodable mono 24 kHz WAV with 142080 frames. output0.wav and output1.wav are decoded from the respective responses. Stage 1 K-step was disabled for turn mode. The WAVs differ. This run logged graph capture, but did not log non-static stock ACL wrapper capture or replay. The direct probe supplies that evidence. No quality or performance equivalence is claimed.
+
+## Request-correlated stage trace
+
+A second run used the same candidate and environment with logging-only instrumentation in `vllm_omni/engine/orchestrator.py`. The original PR head was unchanged. The source additions are recorded in [instrument.py](trace/instrument.py), and [run.sh](trace/run.sh) records the server-side procedure and local prerequisites.
+
+[Stage trace](trace/stage-trace.log) records terminal outputs for stages 0, 1 and 2 for both requests. The request ID prefix in each trace line matches the corresponding response ID. Both responses have `finish_reason: stop` and contain text and audio. See [response 1](trace/response0.json), [response 2](trace/response1.json) and [request log](trace/request.log). The decoded audio SHA256 values match output0.wav and output1.wav above respectively.
+
+The serving run uses turn mode with Stage 1 K-step disabled. It does not demonstrate the K-step model path or non-static stock capture within model serving. Those boundaries remain as described above.

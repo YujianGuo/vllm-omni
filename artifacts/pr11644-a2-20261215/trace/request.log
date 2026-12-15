@@ -1,0 +1,8 @@
+MODEL /data/models/MiniCPM-o-4_5
+HTTP 0 200
+TEXT /choices/0/message/content Hello, I am a large-scale language model developed to assist with various tasks and answer questions.
+WAV /choices/0/message/audio/data 284204 24000 142080
+HTTP 1 200
+TEXT /choices/0/message/content Hello, I am a large-scale language model developed to assist with various tasks and answer questions.
+WAV /choices/0/message/audio/data 284204 24000 142080
+REQUESTS_DONE
