@@ -1,0 +1,5 @@
+(StageEngineCoreProc_stage0_replica0 pid=5440) INFO 12-15 04:05:22 [model_runner.py:1216] Graph capturing finished in 4 secs, took 0.38 GiB
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s](StageEngineCoreProc_stage1_replica0 pid=6178) INFO 12-15 04:06:22 [static_shape_backend.py:347] [minicpmo] static-shape decode capture: graph_size=2 rows=2 q_len=1 kv_capacity=4096 heads=12 attention=FIA
+Capturing CUDA graphs (FULL):  50%|█████     | 1/2 [00:00<00:00,  3.75it/s](StageEngineCoreProc_stage1_replica0 pid=6178) INFO 12-15 04:06:22 [static_shape_backend.py:347] [minicpmo] static-shape decode capture: graph_size=1 rows=1 q_len=1 kv_capacity=4096 heads=12 attention=FIA
+(StageEngineCoreProc_stage1_replica0 pid=6178) INFO 12-15 04:06:24 [model_runner.py:1216] Graph capturing finished in 3 secs, took 0.43 GiB
+INFO:     Application startup complete.

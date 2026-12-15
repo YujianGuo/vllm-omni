@@ -1,0 +1,19 @@
+base_config: /src/vllm_omni/deploy/minicpmo_4_5.yaml
+platforms:
+  npu:
+    stages:
+    - devices: '0'
+      gpu_memory_utilization: 0.62
+      max_model_len: 16384
+      max_num_seqs: 2
+      stage_id: 0
+    - devices: '0'
+      gpu_memory_utilization: 0.22
+      max_num_seqs: 2
+      speculative_config: null
+      stage_id: 1
+    - devices: '0'
+      gpu_memory_utilization: 0.14
+      max_num_seqs: 2
+      stage_id: 2
+session_mode: turn
